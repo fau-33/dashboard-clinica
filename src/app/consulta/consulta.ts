@@ -1,9 +1,9 @@
 import { Component } from '@angular/core';
-import { PainelSimples } from '../painel-simples/painel-simples';
+import { ConsultaPorEspecialidade } from './consulta-por-especialidade/consulta-por-especialidade';
 
 @Component({
   selector: 'app-consulta',
-  imports: [PainelSimples],
+  imports: [ConsultaPorEspecialidade],
   templateUrl: './consulta.html',
   styleUrl: './consulta.css',
 })

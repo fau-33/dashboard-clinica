@@ -1,0 +1,18 @@
+<app-painel-simples tipo="primary" [titulo]="titulo()" col="6">
+  <table class="table table-hover mb-0">
+    <thead>
+      <tr>
+        <th>Especialidade</th>
+        <th>Quantidade</th>
+      </tr>
+    </thead>
+    <tbody>
+      @for (consulta of consultas(); track consulta.especialidade) {
+        <tr>
+          <td>{{ consulta.especialidade }}</td>
+          <td>{{ consulta.quantidade }}</td>
+        </tr>
+      }
+    </tbody>
+  </table>
+</app-painel-simples>
