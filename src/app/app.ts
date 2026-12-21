@@ -1,9 +1,9 @@
 import { Component, signal } from '@angular/core';
-import { OlaMundoComponent } from './ola-mundo/ola-mundo';
+import { PainelSimples } from './painel-simples/painel-simples';
 
 @Component({
   selector: 'app-root',
-  imports: [OlaMundoComponent],
+  imports: [PainelSimples],
   templateUrl: './app.html',
   styleUrl: './app.css'
 })
