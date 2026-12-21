@@ -1,0 +1,36 @@
+.menu {
+  width: 0;
+  min-height: calc(100vh - 56px);
+  border-top: 1px solid #333;
+  background-color: #212529;
+  flex-shrink: 0;
+  overflow: hidden;
+  transition: width 0.5s;
+}
+
+.menu.menu-open {
+  width: 250px;
+}
+
+.menu ul {
+  list-style: none;
+  padding: 10px 0;
+  margin: 0;
+}
+
+.menu ul li.active {
+  background-color: #0d1117;
+}
+
+.menu ul li a {
+  display: block;
+  color: #9d9d9d;
+  padding: 10px 15px;
+  white-space: nowrap;
+  text-decoration: none;
+}
+
+.menu ul li:hover a,
+.menu ul li.active a {
+  color: #fff;
+}
