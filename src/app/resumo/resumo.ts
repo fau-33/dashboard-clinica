@@ -1,9 +1,10 @@
+import { CurrencyPipe } from '@angular/common';
 import { Component } from '@angular/core';
 import { PainelSimples } from '../painel-simples/painel-simples';
 
 @Component({
   selector: 'app-resumo',
-  imports: [PainelSimples],
+  imports: [PainelSimples, CurrencyPipe],
   templateUrl: './resumo.html',
   styleUrl: './resumo.css',
 })

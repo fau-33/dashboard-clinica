@@ -7,7 +7,7 @@
   </app-painel-simples>
   <app-painel-simples col="6" titulo="Faturamento Anterior">
     <div class="d-flex align-items-center justify-content-between p-2">
-      <h1 class="mb-0 fs-2">R$ {{ resumo.faturamento.anterior.valor }}</h1>
+      <h1 class="mb-0 fs-2">{{ resumo.faturamento.anterior.valor | currency:'BRL' }}</h1>
       <span
         class="badge fs-6"
         [class]="resumo.faturamento.anterior.comparativo >= 0 ? 'bg-success' : 'bg-danger'"
@@ -16,7 +16,7 @@
   </app-painel-simples>
   <app-painel-simples col="6" titulo="Faturamento Previsão">
     <div class="d-flex align-items-center justify-content-between p-2">
-      <h1 class="mb-0 fs-2">R$ {{ resumo.faturamento.previsao.valor }}</h1>
+      <h1 class="mb-0 fs-2">{{ resumo.faturamento.previsao.valor | currency:'BRL' }}</h1>
       <span
         class="badge fs-6"
         [class]="resumo.faturamento.previsao.comparativo >= 0 ? 'bg-success' : 'bg-danger'"
