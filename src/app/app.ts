@@ -1,11 +1,11 @@
 import { Component, signal } from '@angular/core';
 import { BarraNavegacao } from './barra-navegacao/barra-navegacao';
 import { MenuLateral } from './menu-lateral/menu-lateral';
-import { PainelSimples } from './painel-simples/painel-simples';
+import { Resumo } from './resumo/resumo';
 
 @Component({
   selector: 'app-root',
-  imports: [BarraNavegacao, MenuLateral, PainelSimples],
+  imports: [BarraNavegacao, MenuLateral, Resumo],
   templateUrl: './app.html',
   styleUrl: './app.css'
 })
