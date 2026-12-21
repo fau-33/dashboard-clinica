@@ -1,9 +1,9 @@
 import { Component, signal } from '@angular/core';
-import { RouterOutlet } from '@angular/router';
+import { OlaMundoComponent } from './ola-mundo/ola-mundo';
 
 @Component({
   selector: 'app-root',
-  imports: [RouterOutlet],
+  imports: [OlaMundoComponent],
   templateUrl: './app.html',
   styleUrl: './app.css'
 })
