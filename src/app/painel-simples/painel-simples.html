@@ -1,1 +1,10 @@
-<p>painel-simples works!</p>
+<div class="col-sm-{{ col() }}">
+  <div class="card border-{{ tipo() }}">
+    <div class="card-header bg-{{ tipo() }} text-white">
+      <h3 class="card-title h6 mb-0">{{ titulo() }}</h3>
+    </div>
+    <div class="card-body">
+      <ng-content></ng-content>
+    </div>
+  </div>
+</div>

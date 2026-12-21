@@ -1,4 +1,4 @@
-import { Component } from '@angular/core';
+import { Component, input } from '@angular/core';
 
 @Component({
   selector: 'app-painel-simples',
@@ -6,4 +6,8 @@ import { Component } from '@angular/core';
   templateUrl: './painel-simples.html',
   styleUrl: './painel-simples.css',
 })
-export class PainelSimples {}
+export class PainelSimples {
+  titulo = input<string>('');
+  col = input<string | number>(6);
+  tipo = input<string>('info');
+}
