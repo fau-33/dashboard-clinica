@@ -1,26 +1,30 @@
-<div class="row g-3">
-  <app-painel-simples titulo="Consultas Marcadas Últimos 30 dias" col="6">
-    <h3 class="text-center mb-0">{{ resumo.consultas.anteriores.total }}</h3>
-  </app-painel-simples>
-  <app-painel-simples titulo="Consultas Marcadas Próximos 30 dias" col="6">
-    <h3 class="text-center mb-0">{{ resumo.consultas.marcadas.total }}</h3>
-  </app-painel-simples>
-  <app-painel-simples col="6" titulo="Faturamento Anterior">
-    <div class="d-flex align-items-center justify-content-between p-2">
-      <h1 class="mb-0 fs-2">{{ resumo.faturamento.anterior.valor | currency:'BRL' }}</h1>
-      <span
-        class="badge fs-6"
-        [class]="resumo.faturamento.anterior.comparativo >= 0 ? 'bg-success' : 'bg-danger'"
-      >{{ resumo.faturamento.anterior.comparativo }}%</span>
-    </div>
-  </app-painel-simples>
-  <app-painel-simples col="6" titulo="Faturamento Previsão">
-    <div class="d-flex align-items-center justify-content-between p-2">
-      <h1 class="mb-0 fs-2">{{ resumo.faturamento.previsao.valor | currency:'BRL' }}</h1>
-      <span
-        class="badge fs-6"
-        [class]="resumo.faturamento.previsao.comparativo >= 0 ? 'bg-success' : 'bg-danger'"
-      >{{ resumo.faturamento.previsao.comparativo }}%</span>
-    </div>
-  </app-painel-simples>
-</div>
+@if (resumo) {
+  <div class="row g-3">
+    <app-painel-simples titulo="Consultas Marcadas Últimos 30 dias" col="6">
+      <h3 class="text-center mb-0">{{ resumo.consultas.anteriores.total }}</h3>
+    </app-painel-simples>
+    <app-painel-simples titulo="Consultas Marcadas Próximos 30 dias" col="6">
+      <h3 class="text-center mb-0">{{ resumo.consultas.marcadas.total }}</h3>
+    </app-painel-simples>
+    <app-painel-simples col="6" titulo="Faturamento Anterior">
+      <div class="d-flex align-items-center justify-content-between p-2">
+        <h1 class="mb-0 fs-2">{{ resumo.faturamento.anterior.valor | currency:'BRL' }}</h1>
+        <span
+          class="badge fs-6"
+          [class]="resumo.faturamento.anterior.comparativo >= 0 ? 'bg-success' : 'bg-danger'"
+        >{{ resumo.faturamento.anterior.comparativo }}%</span>
+      </div>
+    </app-painel-simples>
+    <app-painel-simples col="6" titulo="Faturamento Previsão">
+      <div class="d-flex align-items-center justify-content-between p-2">
+        <h1 class="mb-0 fs-2">{{ resumo.faturamento.previsao.valor | currency:'BRL' }}</h1>
+        <span
+          class="badge fs-6"
+          [class]="resumo.faturamento.previsao.comparativo >= 0 ? 'bg-success' : 'bg-danger'"
+        >{{ resumo.faturamento.previsao.comparativo }}%</span>
+      </div>
+    </app-painel-simples>
+  </div>
+} @else {
+  <p class="text-muted">Carregando resumo...</p>
+}
