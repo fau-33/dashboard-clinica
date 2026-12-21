@@ -1,7 +1,7 @@
 import { CurrencyPipe } from '@angular/common';
-import { HttpClient } from '@angular/common/http';
 import { ChangeDetectorRef, Component, inject, OnInit } from '@angular/core';
 import { PainelSimples } from '../painel-simples/painel-simples';
+import { ResumoService } from './resumo.service';
 
 @Component({
   selector: 'app-resumo',
@@ -10,13 +10,13 @@ import { PainelSimples } from '../painel-simples/painel-simples';
   styleUrl: './resumo.css',
 })
 export class Resumo implements OnInit {
-  private http = inject(HttpClient);
+  private resumoService = inject(ResumoService);
   private cdr = inject(ChangeDetectorRef);
 
   resumo: any = null;
 
   ngOnInit(): void {
-    this.http.get('http://www.devup.com.br/php/api-dashboard/api/resumo').subscribe({
+    this.resumoService.getResumo().subscribe({
       next: (dados) => {
         this.resumo = dados;
         this.cdr.markForCheck();
